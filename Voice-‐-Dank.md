@@ -12,13 +12,13 @@ Aminah hat Nachforschungen zu Erfordernissen für Voice sowohl für assistierte 
 Nach all diesen wertvollen Beiträgen hat sich Aminah 2020 aus dem Voice-Team zurückgezogen. Gegenwärtig verfolgt sie andere Interessen, doch hilft sie Voice als erste Voice-Emerita freundlicherweise mit gelegentlichem Rat. Wir möchten unsere allergrößte Dankbarkeit ausdrücken!
 
 Zur Zeit wird Voice von einem kleinen Kernteam und einer Reihe weiterer Mitwirkender entwickelt.
-#### Voice-Kernteam:
+## Voice-Kernteam:
 - **Karl Lew:** Initiator und leitender Entwickler
 - **Sabbamitta Anagarika:** Prüfung, Planung, Organisation und Koordination; deutsche Übersetzung der Benutzeroberfläche und der Texte auf der Begleitwebseite *Dhammaregen*. Sabbamitta arbeitet auch an einem Projekt für <a href="/dhammaregen/de/500-intro-de">neue deutsche Sutta-Übersetzungen</a>, die auf Voice zu finden sind.
 - **Robbie Robbie Percijn de Jonge:** Voice-Administrator; holländische Übersetzung der Benutzeroberfläche
 - **Madhuwanthi Buddhadasa:** Voice-Administrator; Singhalesische Übersetzung der Benutzeroberfläche & von *About Voice*
 
-#### Sonstige (in alphabetischer Reihenfolge):
+## Sonstige (in alphabetischer Reihenfolge):
 - **Abhibhu Bhikkhu:** Hindi-Übersetzung der Benutzeroberfläche
 - **Phra Robert Dhammanando:** isländische Übersetzung der Benutzeroberfläche
 - **Erlend Neergaard:** norwegische Übersetzung der Benutzeroberfläche
