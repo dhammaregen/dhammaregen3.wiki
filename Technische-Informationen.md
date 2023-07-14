@@ -5,7 +5,7 @@
 * <a href="https://sc-voice.github.io/sc-voice/en/401-translating-voice-ui" target="_blank">Translating Voice UI</a>: Helfen Sie uns, Voice international zu machen; enthält einige Richtlinien für die Übersetzung der Voice-Benutzeroberfläche in andere Sprachen (Englisch).
 
 ## Würdigung
-* [Dank](/voice/de/401-dank): Menschen, die zur Entwicklung von SuttaCentral Voice beigetragen haben und beitragen.
+* [Dank](https://github.com/dhammaregen/dhammaregen3/wiki/Voice-%E2%80%90-Dank): Menschen, die zur Entwicklung von SuttaCentral Voice beigetragen haben und beitragen.
 
 ## Technik und Entwicklung
 * <a href="https://sc-voice.github.io/sc-voice/en/490-dev-install" target="_blank">Installation: Developer</a>: enthält Instruktionen, wie man eine Entwicklerumgebung für Voice einrichtet (Englisch).
