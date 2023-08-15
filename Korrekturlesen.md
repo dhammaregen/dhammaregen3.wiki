@@ -80,8 +80,8 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | SN19 | A. |  |  |
 | SN20 | A. |  |  |
 | SN21 | A. |  |  |
-| SN22 |  |  |  |
-| SN23 |  |  |  |
+| SN22 | A. |  |  |
+| SN23 | A. |  |  |
 | SN24 |  |  |  |
 | SN25 |  |  |  |
 | SN26 |  |  |  |
