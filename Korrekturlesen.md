@@ -82,17 +82,17 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | SN21 | A. |  |  |
 | SN22 | A. |  |  |
 | SN23 | A. |  |  |
-| SN24 |  |  |  |
-| SN25 |  |  |  |
-| SN26 |  |  |  |
-| SN27 |  |  |  |
-| SN28 |  |  |  |
-| SN29 |  |  |  |
-| SN30 |  |  |  |
-| SN31 |  |  |  |
-| SN32 |  |  |  |
-| SN33 |  |  |  |
-| SN34 |  |  |  |
+| SN24 | A. |  |  |
+| SN25 | A. |  |  |
+| SN26 | A. |  |  |
+| SN27 | A. |  |  |
+| SN28 | A. |  |  |
+| SN29 | A. |  |  |
+| SN30 | A. |  |  |
+| SN31 | A. |  |  |
+| SN32 | A. |  |  |
+| SN33 | A. |  |  |
+| SN34 | A. |  |  |
 | SN35 |  |  |  |
 | SN36 |  |  |  |
 | SN37 |  |  |  |
