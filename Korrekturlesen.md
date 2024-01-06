@@ -109,15 +109,15 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | SN33 | A. |  |  |
 | SN34 | A. |  |  |
 | SN35 | A. |  |  |
-| SN36 |  |  |  |
-| SN37 |  |  |  |
-| SN38 |  |  |  |
-| SN39 |  |  |  |
-| SN40 |  |  |  |
-| SN41 |  |  |  |
-| SN42 |  |  |  |
-| SN43 |  |  |  |
-| SN44 |  |  |  |
+| SN36 | A. |  |  |
+| SN37 | A. |  |  |
+| SN38 | A. |  |  |
+| SN39 | A. |  |  |
+| SN40 | A. |  |  |
+| SN41 | A. |  |  |
+| SN42 | A. |  |  |
+| SN43 | A. |  |  |
+| SN44 | A. |  |  |
 | SN45 |  |  |  |
 | SN46 |  |  |  |
 | SN47 | S. |  |  |
