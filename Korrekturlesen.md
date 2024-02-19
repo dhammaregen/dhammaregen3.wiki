@@ -157,8 +157,8 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | SN44 | A. |  |  |
 | SN45 | A. |  |  |
 | SN46 | A. |  |  |
-| SN47 | S. |  |  |
-| SN48 |  |  |  |
+| SN47 | S. | A. |  |
+| SN48 | A. |  |  |
 | SN49 |  |  |  |
 | SN50 |  |  |  |
 | SN51 |  |  |  |
