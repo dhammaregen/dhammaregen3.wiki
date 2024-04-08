@@ -159,14 +159,14 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | SN46 | A. |  |  |
 | SN47 | S. | A. |  |
 | SN48 | A. |  |  |
-| SN49 |  |  |  |
-| SN50 |  |  |  |
-| SN51 |  |  |  |
-| SN52 |  |  |  |
-| SN53 |  |  |  |
-| SN54 | O. |  |  |
-| SN55 |  |  |  |
-| SN56 |  |  |  |
+| SN49 | A. |  |  |
+| SN50 | A. |  |  |
+| SN51 | A. |  |  |
+| SN52 | A. |  |  |
+| SN53 | A. |  |  |
+| SN54 | O. | A. |  |
+| SN55 | A. |  |  |
+| SN56 | A. |  |  |
 
 #### Aṅguttara-Nikāya
 
@@ -177,7 +177,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | AN3 | O. | W. AN3.70  |   |
 | AN4 | O. |   |   |
 | AN5 | O. |   |   |
-| AN6 |   |   |   |
+| AN6 | O. |   |   |
 | AN7 |   |   |   |
 | AN8 |   |   |   |
 | AN9 |   |   |   |
