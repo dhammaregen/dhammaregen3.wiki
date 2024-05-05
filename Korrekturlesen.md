@@ -178,7 +178,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | AN4 | O. |   |   |
 | AN5 | O. |   |   |
 | AN6 | O. |   |   |
-| AN7 |   |   |   |
+| AN7 | O. |   |   |
 | AN8 |   |   |   |
 | AN9 |   |   |   |
 | AN10 |   |   |   |
