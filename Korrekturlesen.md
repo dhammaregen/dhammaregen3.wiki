@@ -191,9 +191,9 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | Kp | O. |  |  |
 | Dhp |  |  |  |
 | Ud | O. |  |  |
-| Iti | O. |  |  |
+| Iti | O.|  |  |
 | Snp |  |  |  |
 | Thag |  |  |  |
-| Thig | O. |  |  |
+| Thig | O. | A. |  |
 | Cp |  |  |  |
 | Mil3.1.1 |  |  |  |
