@@ -12,8 +12,8 @@ In order to bring new examples to Voice:
 
 ### Manage word exceptions
 - Add new exception, i.e. "stamm", on GitHub <a href="https://github.com/sc-voice/scv-bilara/blob/master/src/assets/words-en-exceptions.txt" target="_blank">https://github.com/sc-voice/scv-bilara/blob/master/src/assets/words-en-exceptions.txt</a>
+- Wait for github action to complete
 - Pull changes to your computer
 - Run `scripts/train` in scv-bilara
 - Commit back to GitHub
-- Reboot Voice server
-- Both scv-bilara and Voice recognize "stamm" as a German word now.
+- Scv-bilara recognizes "stamm" as a German word now, websites will also do after scripts have run again.
