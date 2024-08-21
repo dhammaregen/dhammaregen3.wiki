@@ -19,16 +19,16 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 11 | A. |  |  |
 | 12 | A. |  |  |
 | 13 | A. |  |  |
-| 14 |  |  |  |
-| 15 |  |  |  |
-| 16 | O. | Saarland-Gr. |  |
-| 17 |  |  |  |
-| 18 |  |  |  |
-| 19 |  |  |  |
-| 20 |  |  |  |
-| 21 |  |  |  |
-| 22 |  |  |  |
-| 23 |  |  |  |
+| 14 | A. |  |  |
+| 15 | A. |  |  |
+| 16 | O. | Saarland-Gr. | A. |
+| 17 | A. |  |  |
+| 18 | A. |  |  |
+| 19 | A. |  |  |
+| 20 | A. |  |  |
+| 21 | A. |  |  |
+| 22 | A. |  |  |
+| 23 | A. |  |  |
 | 24 |  |  |  |
 | 25 |  |  |  |
 | 26 |  |  |  |
@@ -270,7 +270,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | AN5 | O. |   |   |
 | AN6 | O. |   |   |
 | AN7 | O. |   |   |
-| AN8 |   |   |   |
+| AN8 | O.  |   |   |
 | AN9 |   |   |   |
 | AN10 |   |   |   |
 | AN11 |   |   |   |
