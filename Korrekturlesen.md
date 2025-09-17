@@ -270,19 +270,19 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | AN5 | O. |   |   |
 | AN6 | O. |   |   |
 | AN7 | O. |   |   |
-| AN8 | O.  |   |   |
-| AN9 |   |   |   |
-| AN10 |   |   |   |
-| AN11 |   |   |   |
+| AN8 | O. |   |   |
+| AN9 | O. |   |   |
+| AN10 | O. |   |   |
+| AN11 | O. |   |   |
 
 #### Khuddaka-Nikāya
 
 | Text | Korr. 1 | Korr. 2 | Korr. 3 |
 | :-----: | :-----: | :-----: | :-----: |
-| Kp | O. |  |  |
+| Kp | O. | A. |  |
 | Dhp | A. |  |  |
-| Ud | O. |  |  |
-| Iti | O. |  |  |
+| Ud | O. | A. |  |
+| Iti | O. | A. |  |
 | Snp |  |  |  |
 | Thag |  |  |  |
 | Thig | O. | A. |  |
