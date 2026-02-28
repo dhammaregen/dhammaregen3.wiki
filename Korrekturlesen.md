@@ -284,7 +284,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | Ud | O. | A. |  |
 | Iti | O. | A. |  |
 | Snp |  |  |  |
-| Thag |  |  |  |
+| Thag | O. |  |  |
 | Thig | O. | A. |  |
 | Cp |  |  |  |
 | Mil3.1.1 |  |  |  |
