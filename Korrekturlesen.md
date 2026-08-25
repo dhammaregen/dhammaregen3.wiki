@@ -280,7 +280,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | Text | Korr. 1 | Korr. 2 | Korr. 3 |
 | :-----: | :-----: | :-----: | :-----: |
 | Kp | O. | A. |  |
-| Dhp | A. |  |  |
+| Dhp | A. | O. |  |
 | Ud | O. | A. |  |
 | Iti | O. | A. |  |
 | Snp |  |  |  |
