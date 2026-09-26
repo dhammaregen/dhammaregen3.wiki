@@ -57,9 +57,9 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 10 | S. | A. |  |
 | 11 | A. | So. |  |
 | 12 | A. | So. |  |
-| 13 | A. |  |  |
-| 14 | A. |  |  |
-| 15 | A. |  |  |
+| 13 | A. | So. |  |
+| 14 | A. | So. |  |
+| 15 | A. | So. |  |
 | 16 | A. |  |  |
 | 17 | A. |  |  |
 | 18 | A. |  |  |
@@ -105,7 +105,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 58 | A. | K. |  |
 | 59 | A. | K. |  |
 | 60 | A. | K. |  |
-| 61 | A. |  |  |
+| 61 | A. | K. |  |
 | 62 | A. |  |  |
 | 63 | A. |  |  |
 | 64 | A. |  |  |
