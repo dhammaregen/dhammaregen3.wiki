@@ -115,13 +115,13 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 68 | A. | K. |  |
 | 69 | A. | K. |  |
 | 70 | A. | K. |  |
-| 71 | A. |  |  |
-| 72 | A. |  |  |
-| 73 | A. |  |  |
-| 74 | A. |  |  |
-| 75 | A. |  |  |
-| 76 | A. |  |  |
-| 77 | A. |  |  |
+| 71 | A. | K. |  |
+| 72 | A. | K. |  |
+| 73 | A. | K. |  |
+| 74 | A. | K. |  |
+| 75 | A. | K. |  |
+| 76 | A. | K. |  |
+| 77 | A. | K. |  |
 | 78 | A. |  |  |
 | 79 | A. |  |  |
 | 80 | A. |  |  |
